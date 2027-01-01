@@ -3,14 +3,14 @@ resolver = "2"
 members = ["npu-tinyc", "npu-bench", "npu-client", "npu-sim", "npu-prof"]
 
 [workspace.package]
-version = "0.8.0"
+version = "0.8.1"
 license = "MIT"
 repository = "https://github.com/kindlingai/open-npu"
 readme = "README.md"
 
 [workspace.dependencies]
-open-npu-client = { path = "npu-client", version = "0.8.0" }
-open-npu-tinyc = { path = "npu-tinyc", version = "0.8.0" }
+open-npu-client = { path = "npu-client", version = "0.8.1" }
+open-npu-tinyc = { path = "npu-tinyc", version = "0.8.1" }
 
 # The tests run kernels in the simulator, which is too slow without optimization.
 [profile.dev.package.open-npu-sim]

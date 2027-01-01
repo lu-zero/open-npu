@@ -36,7 +36,7 @@ dependencies = [
 
 [[package]]
 name = "open-npu-bench"
-version = "0.8.0"
+version = "0.8.1"
 dependencies = [
  "libloading",
  "open-npu-sim",
@@ -45,18 +45,18 @@ dependencies = [
 
 [[package]]
 name = "open-npu-client"
-version = "0.8.0"
+version = "0.8.1"
 
 [[package]]
 name = "open-npu-prof"
-version = "0.8.0"
+version = "0.8.1"
 dependencies = [
  "open-npu-tinyc",
 ]
 
 [[package]]
 name = "open-npu-sim"
-version = "0.8.0"
+version = "0.8.1"
 dependencies = [
  "open-npu-client",
  "open-npu-tinyc",
@@ -64,7 +64,7 @@ dependencies = [
 
 [[package]]
 name = "open-npu-tinyc"
-version = "0.8.0"
+version = "0.8.1"
 dependencies = [
  "flatbuffers",
 ]

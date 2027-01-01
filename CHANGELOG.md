@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.8.1](https://github.com/kindlingai/open-npu/compare/v0.8.0...v0.8.1) (2027-01-01)
+
+
+### Features
+
+* **npu-tinyc:** let a resident command set program_bytes ([#96](https://github.com/kindlingai/open-npu/issues/96)) ([8951c03](https://github.com/kindlingai/open-npu/commit/8951c03cd8d9d1d8c8bf5e8cdf14d1bc54791cbf))
+
+
+### Bug Fixes
+
+* **npu-sim:** charge the measured time for a taken jump ([#94](https://github.com/kindlingai/open-npu/issues/94)) ([27df03c](https://github.com/kindlingai/open-npu/commit/27df03c8299a02495a3a851ef43973a6fc132a0f))
+* **npu-sim:** order -0 before +0 in min and max on all hosts ([#97](https://github.com/kindlingai/open-npu/issues/97)) ([5e7e7fb](https://github.com/kindlingai/open-npu/commit/5e7e7fbb317421854efec03df921ca8595ad519c))
+
 ## [0.8.0](https://github.com/kindlingai/open-npu/compare/v0.7.2...v0.8.0) (2026-12-31)
 
 
